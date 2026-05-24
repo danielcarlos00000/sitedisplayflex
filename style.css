@@ -1,0 +1,203 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+}
+
+body {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+header {
+    position: sticky;
+
+    top: 0;
+    width: 22%;
+    height: 100vh;
+}
+
+header ul {
+    list-style: none;
+    text-align: center;
+    margin: 5vh;
+    padding: 0;
+}
+
+.imgfixa {
+    height: 160px;
+    width: 160px;
+    border-radius: 50%;
+    object-fit: cover;
+    text-align: center;
+}
+
+.fixa {
+    margin-top: 3vh;
+    font-family: "Montserrat", sans-serif;
+    font-size: 50px;
+}
+
+.parteb {
+    list-style: none;
+}
+
+.newsletter {
+    margin-top: 30vh;
+    font-family: "Poppins", sans-serif;
+    ;
+}
+
+.imgmeio {
+
+
+    width: 50%;
+    height: 100vh;
+    object-fit: cover;
+}
+
+.textocamadas {
+    margin-top: 20vh;
+    width: 50%;
+}
+
+.hello {
+    position: relative;
+    font-size: 25px;
+    top: -15px;
+    left: 6vh;
+    width: 20%;
+    color: #bfbfbf;
+    z-index: 1;
+}
+
+.nome {
+    position: absolute;
+    font-size: 75px;
+    line-height: 0;
+    color: #ededed;
+    top: 20vh;
+}
+
+.apresentacao {
+    top: 10vh;
+    font-size: 50px;
+    margin-left: 7vh;
+    font-family: "Poppins", sans-serif;
+    font-weight: bold;
+}
+
+
+.dourado {
+    color: #ccb78f;
+}
+
+.texto {
+    font-size: 20px;
+    color: #999999;
+    font-family: "Montserrat", sans-serif;
+    font-weight: 400;
+    
+
+}
+
+section {
+    display: flex;
+    flex-wrap: wrap;
+    width: 78%;
+}
+
+.assinatura {
+    margin-left: 7vh;
+    margin-top: 7%;
+     font-family: "Herr Von Muellerhoff", cursive;
+     font-size: 30px;
+
+}
+
+.icones {
+    margin-left: 9%;
+    margin-top: 5%;
+    margin-right: 5%;
+
+}
+
+.i {
+    margin-left: 9%;
+    margin-top: 5%;
+
+
+}
+
+.ii {
+    margin-left: 9%;
+    margin-top: 5%;
+
+
+}
+
+.iii {
+    margin-left: 9%;
+    margin-top: 5%;
+
+
+}
+
+#follow {
+
+    height: 30vh;
+    width: 100%;
+    margin-left: 22%;
+    margin-top: 5%;
+    text-align: center;
+    font-family: "Poppins", sans-serif;
+    font-size: 10px;
+    font-weight: 300;
+    color: #000000CC;
+}
+
+.imgfollow {
+    display: flex;
+    width: 80%;
+     margin-left: 10%;
+     margin-top: 5vh;
+}
+
+.imgfollow img {
+    height: 180px;
+    width: 180px;
+    flex-wrap: wrap;
+    object-fit: cover;
+
+}
+
+footer {
+    display: flex;
+    flex-wrap: wrap;
+    margin-left: 22%;
+    width: 100%;
+    height: 560px;
+    background-color: #242423;
+    color: #ffff;
+    padding-left: 5%;
+
+}
+
+.recentphotos {
+
+    width: 300px;
+    height: 200px;
+    display: flex;
+    flex-wrap: wrap;
+    object-fit: cover;
+
+}
+
+.recentphotos img {
+    width: 100px;
+    height: 100px;
+}
+
+.r {
+    display: flex;
+    flex-wrap: wrap;
+}
